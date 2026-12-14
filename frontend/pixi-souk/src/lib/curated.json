@@ -15,21 +15,6 @@
   ],
   "sections": [
     {
-      "title": "Desktop Apps",
-      "packages": [
-        "zed",
-        "ghostty",
-        "alacritty",
-        "podman-desktop",
-        "pgadmin4-desktop",
-        "gaphor",
-        "tuxguitar",
-        "panoply",
-        "fastpotify",
-        "shortwave"
-      ]
-    },
-    {
       "title": "Command-Line Essentials",
       "packages": [
         "bat",
